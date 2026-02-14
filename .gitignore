@@ -1,0 +1,42 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Environment variables / secrets
+.env
+app/config.py
+
+# Data files / embeddings
+data/
+index/faiss_index/
+*.db
+*.sqlite
+
+# Hugging Face cache / model weights
+.cache/
+sentence-transformers/
+
+# Logs
+*.log
+
+# Jupyter / notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# Docker / container-related
+*.dockerfile
+*.env
